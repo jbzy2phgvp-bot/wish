@@ -28,6 +28,10 @@ The documentation will be a short task-based tutorial: numbered steps, one actio
 
 For a complete, step-by-step walkthrough of the core task — creating a course notes page — see the [Quick Start guide](quick-start.md).
 
+## Editing pass
+
+The six style rules, the before/after examples, the revision log, the peer comment, and the result check for the Chapter 2 guide are recorded in the [editing log](chapter-2-edit.md).
+
 ## Tool choice
 
 I chose GitHub plus Markdown to host this project because it keeps the writing under version control, so every revision of the draft is saved and reviewable. Markdown files are plain text, which makes them easy to edit in a browser without special software, and GitHub renders them cleanly for readers. This also matches how real product documentation teams manage drafts, reviews, and published pages.
