@@ -24,6 +24,10 @@ Individual project for the technical writing course. This repository hosts the p
 
 The documentation will be a short task-based tutorial: numbered steps, one action per step, real UI labels from Notion, and a screenshot reference for each task where possible.
 
+## Quick start
+
+For a complete, step-by-step walkthrough of the core task — creating a course notes page — see the [Quick Start guide](quick-start.md).
+
 ## Tool choice
 
 I chose GitHub plus Markdown to host this project because it keeps the writing under version control, so every revision of the draft is saved and reviewable. Markdown files are plain text, which makes them easy to edit in a browser without special software, and GitHub renders them cleanly for readers. This also matches how real product documentation teams manage drafts, reviews, and published pages.
@@ -31,3 +35,7 @@ I chose GitHub plus Markdown to host this project because it keeps the writing u
 ## Practice material
 
 The earlier tutorial from class is kept under [`practice/`](practice/create-a-private-repository.md).
+
+## References
+
+Reference the Hello World tutorial from class (include its link) before writing your own guide. I put acknowledgments before the steps in my guide, so readers know who to credit for the material.
