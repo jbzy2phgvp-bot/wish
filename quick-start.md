@@ -1,42 +1,43 @@
-# Quick Start: Create a Course Notes Page in Notion
+# Quick Start: Create a Poster in Canva
 
-This guide walks you through one core task: creating a course notes page in Notion. It takes about five minutes.
+This guide walks you through one core task: creating an event poster in Canva. It takes about five minutes.
 
 ## Before you start
 
-- You need a Notion account. If you do not have one, sign up for free at [notion.so](https://www.notion.so).
+- You need a Canva account. If you do not have one, sign up for free at [canva.com](https://www.canva.com).
 
-## Step 1: Open your workspace
+## Step 1: Open the template search
 
-1. Sign in to Notion in a web browser.
-2. In the left sidebar, click the workspace name to open your main workspace.
+1. Sign in to Canva in a web browser.
+2. On the home page, click the search box that says **Search templates**.
 
-## Step 2: Create a new page
+## Step 2: Find a poster template
 
-1. In the left sidebar, click the **+ New page** button.
-2. Notion opens a blank page with an **Untitled** title field at the top.
+1. Type `event poster` in the search box.
+2. Press **Enter** to see the results.
 
-## Step 3: Name the page
+## Step 3: Open a template
 
-1. Click the title field, which shows **Untitled**.
-2. Type a name for your notes page, for example `EN 101 — Course Notes`.
-3. Press **Enter**.
+1. Click a template to preview it.
+2. Click the **Customize this template** button.
 
-## Step 4: Add your first note
+## Step 4: Add your event details
 
-1. Below the title, click the empty line that says **Type / for commands**.
-2. Type the name of your first lecture, for example `Week 1 — Introduction`.
-3. Press **Enter** to save the text as a heading.
+1. Double-click the headline text on the poster.
+2. Type your event name, for example `EN 101 — Spring Social`.
+3. Press **Enter** to save the text.
 
-## Step 5: Save your page
+## Step 5: Export a PDF
 
-Notion saves your page automatically as you type. You do not need a **Save** button.
+1. Click the **Download** button in the top-right corner.
+2. In the **File type** menu, select **PDF Print**.
+3. Click **Download** again to save the file.
 
 ## You're done
 
-You now have a course notes page. To organize it with headings and sections, see the next guide, or to share it with classmates, see **Share a viewing link**.
+You now have an event poster saved as a PDF. To share the editable design with classmates, click the **Share** button and create a view-only link.
 
 ## Troubleshooting
 
-- **The page did not open** — Make sure you are signed in and connected to the internet, then refresh the browser.
-- **The title stayed Untitled** — Click the title again and make sure you typed in the title field, not the body.
+- **No templates appear** — Check your internet connection and refresh the browser.
+- **The download did not start** — Make sure you selected **PDF Print**, then click **Download** again.

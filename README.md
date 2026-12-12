@@ -4,29 +4,29 @@ Individual project for the technical writing course. This repository hosts the p
 
 ## Project proposal
 
-- **Product:** Notion
-- **Platform:** Web (browser, desktop and mobile browsers)
-- **Intended reader:** Students who keep course notes in Notion but have never organized them or shared them with classmates.
+- **Product:** Canva
+- **Platform:** Web (canva.com in a desktop or mobile browser)
+- **Intended reader:** Student event organizers who need to promote club events but have never used a design tool.
 - **Tasks the documentation will cover:**
-  1. Create a course notes page.
-  2. Organize the page with headings and simple sections.
-  3. Share a viewing link with classmates.
+  1. Create a poster from a template.
+  2. Customize the poster with event text and colors.
+  3. Export the finished poster as a PDF.
 
 ## Document plan
 
 | Section | Purpose | Notes for the reader |
 | --- | --- | --- |
-| Before you start | Sign in to Notion on the web | Assumes a registered account |
-| Create a notes page | Task 1 | Steps with verified UI labels |
-| Organize the page | Task 2 | Headings, toggles, short paragraphs |
-| Share a viewing link | Task 3 | Includes permission warning (view only) |
-| Troubleshooting | Common problems | Sharing fails, page not found |
+| Before you start | Sign in to Canva on the web | Assumes a registered account |
+| Create a poster | Task 1 | Start from a template; verified UI labels |
+| Customize the poster | Task 2 | Edit text, change colors, move elements |
+| Export a PDF | Task 3 | Choose the PDF file type and download |
+| Troubleshooting | Common problems | Template not found, download fails |
 
-The documentation will be a short task-based tutorial: numbered steps, one action per step, real UI labels from Notion, and a screenshot reference for each task where possible.
+The documentation will be a short task-based tutorial: numbered steps, one action per step, real UI labels from Canva, and a screenshot reference for each task where possible.
 
 ## Quick start
 
-For a complete, step-by-step walkthrough of the core task — creating a course notes page — see the [Quick Start guide](quick-start.md).
+For a complete, step-by-step walkthrough of the core task — creating a poster — see the [Quick Start guide](quick-start.md).
 
 ## Editing pass
 
