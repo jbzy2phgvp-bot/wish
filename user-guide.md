@@ -42,7 +42,7 @@ Reopen the poster and confirm that a balloon graphic appears in the top corner a
 
 ### Check the result
 
-Check the link.
+Open the copied link in a different browser. Confirm that the poster opens and that a viewer can read it but cannot change the design.
 
 ## Notes for verification
 
