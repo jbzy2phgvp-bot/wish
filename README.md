@@ -30,7 +30,7 @@ For a complete, step-by-step walkthrough of the core task — creating a course 
 
 ## Editing pass
 
-The six style rules, the before/after examples, the revision log, the peer comment, and the result check for the Chapter 2 guide are recorded in the [editing log](chapter-2-edit.md).
+The six style rules, the before/after examples, the suggested changes (six-change revision log), the uncertain facts kept for verification, the peer comment, and the result check for the Chapter 2 guide are recorded in the [editing log](chapter-2-edit.md). The edits preserve the chosen product, scope, and verified UI labels.
 
 ## Tool choice
 

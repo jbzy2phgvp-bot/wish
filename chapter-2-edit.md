@@ -1,6 +1,6 @@
 # Chapter 2 Edit: Style Rules and Revision Log
 
-This page records the editing pass on my Chapter 2 guide (`quick-start.md`). It contains the selected excerpt, six style rules with before/after examples, a revision log of six changes, one peer comment, and one result check.
+This page records the editing pass on my Chapter 2 guide (`quick-start.md`). It contains the selected excerpt, six style rules with before/after examples, a revision log of six changes, a list of uncertain facts, one peer comment, and one result check.
 
 ## Selected excerpt (about 160 words from the guide)
 
@@ -99,6 +99,19 @@ Describe what the product does in the present tense.
 - **Before:** The title stayed "Untitled"
 - **After:** The title stayed **Untitled**
 
+## Uncertain facts
+
+The constraints for this editing pass were to keep the chosen product (Notion) and scope unchanged, and to keep only the UI labels that were verified in the account. The six suggested changes above are all style-level edits, so no verified label or factual claim was altered. The statements below could not be verified from the writing environment alone; they are listed here for a reader or peer editor to confirm in a live Notion account before the guide is published.
+
+- **Free sign-up at notion.so** — Whether an account can be created for free, and whether payment details are ever required, can change over time. Confirm on the live sign-up page.
+- **UI labels (`+ New page`, `Untitled`, `Type / for commands`)** — These labels come from the English web version. They may differ by language, by device (web vs. desktop or mobile browser), or after a Notion interface update. Re-check each label in the reader's own browser before treating it as verified.
+- **Automatic saving** — The claim that "Notion saves your page automatically" and that no **Save** button is needed depends on current product behavior and a working internet connection; verify that no manual save control appears.
+- **Heading behavior in Step 4** — Pressing **Enter** after typing a line does not always turn it into a heading; confirm the exact behavior in the current editor.
+- **"View only" sharing permission (Task 3 in the plan)** — The sharing step is planned but not yet written, so the exact menu labels and whether viewers can be granted edit rights are unverified. The document plan flags a permission warning until this is checked.
+- **Troubleshooting advice** — "Refresh the browser" and the sign-in requirement are general fixes; confirm they actually resolve the two listed problems before relying on them.
+
+No uncertain fact was silently rewritten during editing; each one is either kept with its verified label or flagged above for later verification.
+
 ## Peer comment
 
 > "The steps are clear and follow one action each. I suggest adding a short note in Step 4 to explain the difference between a heading and a paragraph, because a first-time reader may not know which one to choose."
@@ -112,5 +125,6 @@ After applying the six changes, I re-read the guide and checked it against each 
 - [x] Each step has a single action.
 - [x] All UI labels are bold.
 - [x] No repeated or redundant instructions remain.
+- [x] Uncertain facts are listed separately instead of being silently changed.
 
 The revised guide now passes all six style rules.
