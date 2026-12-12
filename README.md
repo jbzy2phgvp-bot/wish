@@ -24,9 +24,10 @@ Individual project for the technical writing course. This repository hosts the p
 
 The documentation will be a short task-based tutorial: numbered steps, one action per step, real UI labels from Canva, and a screenshot reference for each task where possible.
 
-## Quick start
+## Guides
 
-For a complete, step-by-step walkthrough of the core task — creating a poster — see the [Quick Start guide](quick-start.md).
+- [Quick start](quick-start.md) — create an event poster and export a PDF.
+- [User guide](user-guide.md) — customize the design and share a view-only link.
 
 ## Editing pass
 
