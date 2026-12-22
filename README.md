@@ -28,6 +28,7 @@ The documentation will be a short task-based tutorial: numbered steps, one actio
 
 - [Quick start](quick-start.md) — create an event poster and export a PDF.
 - [User guide](user-guide.md) — customize the design and share a view-only link.
+- [FAQ](faq.md) — short answers about PDF export, sharing permissions, and templates.
 
 ## Editing pass
 
