@@ -32,7 +32,14 @@ The documentation will be a short task-based tutorial: numbered steps, one actio
 
 ## Editing pass
 
-The six style rules, the before/after examples, the suggested changes (six-change revision log), the uncertain facts kept for verification, the peer comment, and the result check for the Chapter 2 guide are recorded in the [editing log](chapter-2-edit.md). The edits preserve the chosen product, scope, and verified UI labels.
+The Chapter 2 editing exercise is recorded in four files, as required by the writing-style lesson:
+
+- [style-guide.md](style-guide.md) — six style rules with before/after examples.
+- [before.md](before.md) — the ~180-word draft before revision.
+- [after.md](after.md) — the revised guide.
+- [review.md](review.md) — six explained changes, the peer comment, the result check, uncertain facts kept for verification, and the AI disclosure.
+
+The edits preserve the chosen product, scope, and verified UI labels.
 
 ## Tool choice
 
@@ -44,4 +51,4 @@ The earlier tutorial from class is kept under [`practice/`](practice/create-a-pr
 
 ## References
 
-Reference the Hello World tutorial from class (include its link) before writing your own guide. I put acknowledgments before the steps in my guide, so readers know who to credit for the material.
+Before writing my own guide, I read the class reference: the [GitHub Hello World tutorial](https://docs.github.com/en/get-started/start-your-journey/hello-world), which teaches the same task-first, step-by-step structure used here. I put the account requirements before the steps in my guide, so readers know what to prepare before they start.
