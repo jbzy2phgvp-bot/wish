@@ -10,6 +10,7 @@ Short answers for student event organizers using Canva on the web. For full step
 
 **Check / source:** Canva's official tool pages describe the **Share → Download → PDF Standard / PDF Print** flow and state that the PDF tool is free to use ([Canva JPG-to-PDF tool](https://www.canva.com/features/jpg-to-pdf-converter/), [Canva PDF editor](https://www.canva.com/pdf-editor/)). Canva also documents a free plan and a Pro plan with different access to premium content.
 **Local test:** Pending — confirm in the reader's own free account that a template made only from free elements exports as PDF without a payment prompt.
+**Scope:** Canva on the web, personal free account; PDF export of a design made with free elements.
 
 ## Can classmates edit my poster if I send them a view-only link?
 
@@ -17,6 +18,7 @@ Short answers for student event organizers using Canva on the web. For full step
 
 **Check / source:** Canva's help centre states that under a collaboration link you can "select Anyone with the link" and "set the permission to Can view or Can comment", and that invitees can be given "Can edit" access only when needed ([Canva Help: secure sharing](https://www.canva.com/help/secure-sharing-designs-canva/), [Canva Help: sharing permissions](https://www.canva.com/help/sharing-permissions/)).
 **Local test:** Pending — open the link in a second browser and confirm the viewer can read but cannot edit.
+**Scope:** Canva on the web; a collaboration link set to **Can view**, with **Can edit** granted only to invited collaborators.
 
 ## Why can't I find a poster template when I search?
 
@@ -24,3 +26,4 @@ Short answers for student event organizers using Canva on the web. For full step
 
 **Check / source:** Canva's help centre offers guidance on searching for templates and explains that some content is premium ([Canva Help](https://www.canva.com/help/)).
 **Local test:** Pending — in a live account, search `event poster` and record whether poster templates appear on the free plan.
+**Scope:** Canva on the web; template availability depends on the current library, language setting, and plan.
