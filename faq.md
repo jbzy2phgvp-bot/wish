@@ -18,7 +18,7 @@ Short answers for student event organizers using Canva on the web. For full step
 
 **Check / source:** Canva's help centre states that under a collaboration link you can "select Anyone with the link" and "set the permission to Can view or Can comment", and that invitees can be given "Can edit" access only when needed ([Canva Help: secure sharing](https://www.canva.com/help/secure-sharing-designs-canva/), [Canva Help: sharing permissions](https://www.canva.com/help/sharing-permissions/)).
 **Local test:** Pending — open the link in a second browser and confirm the viewer can read but cannot edit.
-**Scope:** Canva on the web; a collaboration link set to **Can view**, with **Can edit** granted only to invited collaborators.
+**Scope:** Canva on the web; a collaboration link set to **Can view** or **Can comment** (people with comment access can annotate but cannot change the design), with **Can edit** granted only to invited collaborators.
 
 ## Why can't I find a poster template when I search?
 
